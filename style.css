@@ -152,53 +152,53 @@ nav a:hover {
 }
 /* CONTACT PAGE */
 
-.contact {
-    padding: 70px;
-    text-align: center;
-    background: #ffffff;
-}
-
-.contact h1 {
-    font-size: 36px;
-    color: #0b4da2;
-    margin-bottom: 10px;
-}
-
-.contact p {
-    color: #555;
-    margin-bottom: 40px;
-}
-
-.contact-form {
-    max-width: 500px;
-    margin: auto;
-    display: flex;
-    flex-direction: column;
+.contact-form h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #0b1f3b;
 }
 
 .contact-form input,
-.contact-form select,
 .contact-form textarea {
-    margin-bottom: 15px;
-    padding: 12px;
-    font-size: 15px;
-    border-radius: 4px;
-    border: 1px solid #ccc;
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid #d0d7e2;
+  font-size: 16px;
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #143d6b;
 }
 
 .contact-form button {
-    background: #f57c00;
-    color: white;
-    padding: 14px;
-    font-size: 16px;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
+  width: 100%;
+  padding: 14px;
+  font-size: 18px;
+  background: #143d6b;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.3s ease;
 }
 
 .contact-form button:hover {
-    background: #e36c00;
+  background: #0b1f3b;
 }
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #1c1c1c;
+  background: #ffffff;
+}
+
+a {
+  text-decoration: none;
+}
+
 /* ABOUT PAGE */
 
 .about {
@@ -299,6 +299,53 @@ nav a:hover {
 }
 
 /* HERO SECTION */
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background: #0b1f3b;
+}
+
+.logo-text .bright {
+  color: #fff;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.logo-text .solution {
+  color: #ff8c00;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.navbar nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 15px;
+}
+
+.navbar nav .btn {
+  background: #ff8c00;
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+/* HERO SECTION */
 .hero {
   height: 100vh;
   width: 100%;
@@ -348,10 +395,11 @@ nav a:hover {
 }
 
 
+/* SERVICES */
 .services {
   padding: 80px 40px;
-  background: #f4f6f8;
   text-align: center;
+  background: #f4f6f8;
 }
 
 .services h2 {
@@ -375,9 +423,436 @@ nav a:hover {
   font-size: 18px;
   font-weight: 600;
   box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-  transition: transform 0.3s;
+}
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #eef2f6;
+  color: #333;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 50px;
+  background: linear-gradient(90deg, #0b1f3b, #143d6b);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo-text .bright {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 22px;
+}
+
+.logo-text .solution {
+  color: #ff9a1f;
+  font-weight: 700;
+  font-size: 22px;
+}
+
+.navbar nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: 15px;
+  transition: opacity 0.3s;
+}
+
+.navbar nav a:hover {
+  opacity: 0.8;
+}
+
+.navbar nav .btn {
+  background: #ff9a1f;
+  padding: 9px 18px;
+  border-radius: 20px;
+  color: #000;
+  font-weight: 600;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  .hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: transparent; /* no color */
+}
+
+
+.hero-logo {
+  width: 90%;
+  max-width: 1200px;
+  height: auto;
+  animation: fadeIn 1.5s ease;
+}
+
+/* smooth fade-in */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ===== SERVICES SECTION ===== */
+.services {
+  padding: 90px 40px;
+  text-align: center;
+
+  /* soft contrast from hero */
+  background: linear-gradient(to bottom, #eef2f6, #ffffff);
+}
+
+.services h2 {
+  font-size: 38px;
+  margin-bottom: 50px;
+  color: #0b1f3b;
+}
+
+/* service cards grid */
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* cards */
+.service-card {
+  background: #ffffff;
+  padding: 45px 25px;
+  border-radius: 14px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #0b1f3b;
+
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* hover effect */
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 45px rgba(0,0,0,0.12);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero {
+    height: 80vh;
+  }
+
+  .services h2 {
+    font-size: 30px;
+  }
+}
+/* SERVICES SECTION */
+.services {
+  padding: 80px 8%;
+  background: #f7f9fc; /* light professional background */
+}
+
+.services h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 50px;
+  color: #0b1f3b;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.service-card {
+  background: #ffffff;
+  padding: 40px 20px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
+  color: #143d6b;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  cursor: pointer;
 }
 
 .service-card:hover {
   transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+/* CONTACT PAGE */
+.contact-page {
+  min-height: 100vh;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.contact-form {
+  width: 100%;
+  max-width: 600px;
+  background: #f7f9fc;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #0b1f3b;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid #d0d7e2;
+  font-size: 16px;
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #143d6b;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 14px;
+  font-size: 18px;
+  background: #143d6b;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: #0b1f3b;
+}
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #1c1c1c;
+  background: #ffffff;
+}
+
+a {
+  text-decoration: none;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #ffffff;
+  color: #1f2933;
+  line-height: 1.6;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ffffff;
+}
+
+.hero-container {
+  text-align: center;
+}
+
+.hero-logo {
+  max-width: 85%;
+  height: auto;
+}
+
+.hero-btn {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 15px 36px;
+  background: #0f3c68;
+  color: #ffffff;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.hero-btn:hover {
+  background: #092c4d;
+  transform: translateY(-3px);
+}
+
+/* ================= SERVICES ================= */
+
+.services {
+  padding: 90px 8%;
+  background: linear-gradient(135deg, #f2f5f9, #e8eef6);
+}
+
+.services h2 {
+  text-align: center;
+  font-size: 38px;
+  margin-bottom: 60px;
+  color: #0f3c68;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 35px;
+}
+
+.service-card {
+  background: #ffffff;
+  padding: 45px 30px;
+  text-align: center;
+  border-radius: 18px;
+  font-size: 20px;
+  font-weight: 600;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 55px rgba(0,0,0,0.12);
+}
+
+/* ================= CONTACT ================= */
+
+.contact {
+  padding: 90px 8%;
+  background: #0f3c68;
+  color: #ffffff;
+}
+
+.contact h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 50px;
+}
+
+.contact-form {
+  max-width: 650px;
+  margin: auto;
+  background: #ffffff;
+  padding: 45px;
+  border-radius: 20px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+  color: #1f2933;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  border: 1px solid #cfd8e3;
+  font-size: 16px;
+}
+
+.contact-form textarea {
+  resize: none;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 15px;
+  background: #0f3c68;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.contact-form button:hover {
+  background: #092c4d;
+}
+/* ===== SAFE PROFESSIONAL SECTION ENHANCEMENTS ===== */
+
+/* SERVICES BACKGROUND */
+.services {
+  background: linear-gradient(135deg, #f2f5f9, #e6ecf5);
+  padding: 80px 60px;
+}
+
+/* SERVICE CARDS POLISH */
+.service-card,
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover,
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.12);
+}
+
+/* CONTACT PAGE BACKGROUND */
+.contact,
+.contact-page {
+  background: linear-gradient(135deg, #0b1f3b, #143d6b);
+  padding: 90px 20px;
+}
+
+/* CONTACT FORM CARD */
+.contact-form {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 40px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+}
+
+/* CONTACT HEADING COLOR FIX */
+.contact h2,
+.contact-form h2 {
+  color: #0b1f3b;
+}
+body {
+  background: red !important;
 }
