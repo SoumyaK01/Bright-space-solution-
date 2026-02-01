@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us | Bright Space Solution</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            padding: 40px;
+        }
+        .contact-box {
+            max-width: 600px;
+            margin: auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        input, select, textarea, button {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+        button {
+            background: #0b1f3b;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background: #142f5f;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="contact-box">
+    <h2>Request a Service</h2>
+
+    <form id="serviceForm">
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+
+        <select name="service" required>
+            <option value="">Select Service</option>
+            <option>Housekeeping</option>
+            <option>Gardening</option>
+            <option>Hospitality</option>
+            <option>Security</option>
+            <option>Other</option>
+        </select>
+
+        <textarea name="message" rows="4" placeholder="Describe your requirement" required></textarea>
+
+        <button type="submit">Submit Request</button>
+    </form>
+</div>
+
+<script>
+document.getElementById("serviceForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const form = this;
+    const formData = new FormData(form);
+
+    fetch("https://script.google.com/macros/s/AKfycby8-vVAuoUxoRJObtDu093CSoc1ytCsEplKYHCFCRR9i1iYXuLDJZt_L2K41toRPROa/exec", {
+        method: "POST",
+        body: formData
+    })
+    .then(response => response.text())
+    .then(() => {
+        alert("✅ Request submitted successfully!");
+        form.reset();
+    })
+    .catch((error) => {
+        alert("❌ Network error. Please try again.");
+        console.error(error);
+    });
+});
+</script>
+
+</body>
+</html>
